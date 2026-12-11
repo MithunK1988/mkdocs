@@ -1,5 +1,7 @@
 ---
 title: ltsrch flags
+seo:
+  title: ltsrch flags
 search:
   exclude: true
   excludeAi: true

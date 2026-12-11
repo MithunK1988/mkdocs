@@ -2,7 +2,8 @@
   "serializerVersion": 1,
   "languages": [
     { "code": "en", "default": true },
-    { "code": "fr" }
+    { "code": "fr" },
+    { "code": "af" }
   ],
   "nodes": [
     {
@@ -69,7 +70,7 @@
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "ltc-depth-1/ltsrch-flags.md" }
+            { "langs": ["en"], "path": "ltc-depth-1/ltsrch-flags-test.md" }
           ]
         },
         {
@@ -551,6 +552,11 @@
         {
           "paths": [
             { "langs": ["en"], "path": "edge-25nov/cafe-unicode-1.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/qr84-empty-renamed.md" }
           ]
         }
       ]

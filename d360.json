@@ -164,6 +164,38 @@
     {
       "paths": [
         { "langs": ["af", "en", "fr"], "path": "edge-25nov/README.md" }
+      ],
+      "children": [
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/con-page.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/con-1.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/setup.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/setup-1.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/setup-2.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "edge-25nov/setup-3.md" }
+          ]
+        }
       ]
     }
   ]

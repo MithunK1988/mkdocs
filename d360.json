@@ -1,9 +1,7 @@
 {
   "serializerVersion": 1,
   "languages": [
-    { "code": "af" },
-    { "code": "en", "default": true },
-    { "code": "fr" }
+    { "code": "en", "default": true }
   ],
   "nodes": [
     {
@@ -39,6 +37,13 @@
                             {
                               "paths": [
                                 { "langs": ["af", "en", "fr"], "path": "ltc-depth-1/ltc-depth-2/ltc-depth-3/ltc-depth-4/ltc-depth-5/ltc-depth-6/ltc-depth-7/README.md" }
+                              ],
+                              "children": [
+                                {
+                                  "paths": [
+                                    { "langs": ["en"], "path": "ltc-depth-1/ltc-depth-2/ltc-depth-3/ltc-depth-4/ltc-depth-5/ltc-depth-6/ltc-depth-7/test.md" }
+                                  ]
+                                }
                               ]
                             }
                           ]

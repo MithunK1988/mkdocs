@@ -1,5 +1,10 @@
 {
-  "groups": [],
+  "groups": [
+    {
+      "name": "Review",
+      "description": "Internal editorial state. Labels never reach the knowledge base site."
+    }
+  ],
   "labels": [
     {
       "uniqueId": "ltc-label",
@@ -30,6 +35,12 @@
       "uniqueId": "ltrglabx1795159363990",
       "name": "ltrglabx1795159363990",
       "description": "x"
+    },
+    {
+      "uniqueId": "sample-content",
+      "name": "Sample content",
+      "description": "Seeded when the project was created. Safe to edit or delete.",
+      "group": "Review"
     }
   ]
 }

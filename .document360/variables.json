@@ -1,3 +1,40 @@
 {
-  "variables": []
+  "variables": [
+    {
+      "name": "ltb12qv1",
+      "global": false,
+      "languages": [
+        {
+          "code": "en",
+          "value": "val ltb12qv1",
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "ltrgvar1_1795159381007",
+      "global": true,
+      "value": "ltrg 1"
+    },
+    {
+      "name": "ltrgvar2_1795159381007",
+      "global": true,
+      "value": "ltrg 2"
+    },
+    {
+      "name": "ltrgvar3_1795159381007",
+      "global": true,
+      "value": "ltrg 3"
+    },
+    {
+      "name": "ltsrchvar",
+      "global": true,
+      "value": "glintmarlinold"
+    },
+    {
+      "name": "xb_vara",
+      "global": true,
+      "value": "xb var a value"
+    }
+  ]
 }
